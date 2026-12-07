@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Duel de l'Avent</title>
+</head>
+<body style="margin:0;background:#2a160e;color:#fff7ec;font-family:system-ui,sans-serif">
+<p id="m" style="padding:24px;font-size:18px">Chargement du calendrier…</p>
+<script>
+// Charge le jeu depuis le script Google, sans utiliser les comptes Google du téléphone
+fetch("https://script.google.com/macros/s/AKfycbyVjnnsWw8V150POpTycFY3jUZE8_CUCjI75NlI7Ndv0QlxFPVl30hB8D4t39yqqu1p/exec?page=web", { credentials: "omit" })
+  .then(function (r) { return r.text(); })
+  .then(function (h) { document.open(); document.write(h); document.close(); })
+  .catch(function () { document.getElementById("m").textContent = "Impossible de charger le jeu. Recharge la page."; });
+</script>
+</body>
+</html>
